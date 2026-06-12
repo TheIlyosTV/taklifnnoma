@@ -10,3 +10,4 @@ Onlayn to'y taklifnomasi (bir faylli sayt).
 ## Tahrirlash
 - Ism, sana, manzil, karta raqami va matnlar `index.html` ichida.
 - Rasmlar (gullar, bulutlar) va shriftlar internetdan yuklanadi.
+# taklifnnoma
